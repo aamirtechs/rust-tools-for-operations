@@ -1,0 +1,128 @@
+# Rust Tools for Operations
+
+A curated list of 58 Rust tools for operations, support, logistics, and e-commerce teams.
+
+Developers keep rewriting infrastructure in Rust for a reason: fast startup, low memory, single binary deploys, and fewer runtime surprises. This list collects the tools an operator would actually reach for, not every Rust project on GitHub.
+
+## Selection criteria
+
+- Real, public, and actively maintained. Every entry was verified on GitHub on 2026-12-15, with approximate star count noted.
+- Useful to operations, support, logistics, or e-commerce work, not only to Rust developers.
+- Original one-line verdict per tool. No copied marketing descriptions.
+- Quality over padding. If a category has five strong tools, it lists five.
+
+## Contents
+
+- [CLI and terminal productivity](#cli-and-terminal-productivity)
+- [Log, CSV, and data processing](#log-csv-and-data-processing)
+- [APIs and web services](#apis-and-web-services)
+- [Databases, search, and queues](#databases-search-and-queues)
+- [Monitoring and reliability](#monitoring-and-reliability)
+- [Self-hosted business tools](#self-hosted-business-tools)
+
+## CLI and terminal productivity
+
+| Tool | What it does | Best for | Stars |
+|------|--------------|----------|-------|
+| [ripgrep](https://github.com/BurntSushi/ripgrep) | Search huge codebases and log folders in seconds. | support investigations | 71k |
+| [fd](https://github.com/sharkdp/fd) | Find files by name without remembering find syntax. | ops file hunts | 45k |
+| [bat](https://github.com/sharkdp/bat) | Read configs and logs with syntax highlighting. | config review | 62k |
+| [eza](https://github.com/eza-community/eza) | List directories with git status and icons. | daily terminal work | 24k |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | Jump to frequent project folders by partial name. | multi project ops | 41k |
+| [starship](https://github.com/starship/starship) | One fast prompt across shells and servers. | team shell setup | 61k |
+| [hyperfine](https://github.com/sharkdp/hyperfine) | Benchmark commands before and after a fix. | performance proof | 29k |
+| [procs](https://github.com/dalance/procs) | See processes in a readable modern table. | server triage | 6k |
+| [bottom](https://github.com/ClementTsang/bottom) | Watch CPU, memory, disk, and network live. | incident response | 14k |
+| [zellij](https://github.com/zellij-org/zellij) | Keep panes and sessions for long running ops work. | remote sessions | 37k |
+| [nushell](https://github.com/nushell/nushell) | Treat command output as structured data. | data heavy shell work | 41k |
+| [just](https://github.com/casey/just) | Save repeatable runbook commands in one file. | runbooks | 37k |
+| [mise](https://github.com/jdx/mise) | Manage tool versions and tasks per project. | dev environments | 37k |
+| [dust](https://github.com/bootandy/dust) | Find what is eating disk space, visually. | disk incidents | 13k |
+| [broot](https://github.com/Canop/broot) | Navigate and act on deep folder trees fast. | file cleanup | 13k |
+| [gitui](https://github.com/gitui-org/gitui) | Stage, commit, and inspect git without leaving terminal. | release work | 23k |
+| [delta](https://github.com/dandavison/delta) | Read diffs clearly during reviews and hotfixes. | code review | 33k |
+
+## Log, CSV, and data processing
+
+| Tool | What it does | Best for | Stars |
+|------|--------------|----------|-------|
+| [qsv](https://github.com/dathere/qsv) | Slice, join, validate, and profile large CSV exports. | e-commerce exports | 4k |
+| [xan](https://github.com/medialab/xan) | Fast CSV wrangling with a friendly command set. | catalog cleanup | 5k |
+| [hl](https://github.com/pamburus/hl) | Read JSON and logfmt logs like a human. | log debugging | 3k |
+| [Polars](https://github.com/pola-rs/polars) | DataFrames that handle large operational datasets fast. | reporting pipelines | 41k |
+| [DataFusion](https://github.com/apache/datafusion) | Run SQL over files and streams with an embeddable engine. | analytics services | 10k |
+| [Vector](https://github.com/vectordotdev/vector) | Collect, transform, and route logs and metrics. | observability pipelines | 23k |
+| [Quickwit](https://github.com/quickwit-oss/quickwit) | Search logs and traces at scale on object storage. | log search | 12k |
+| [Arroyo](https://github.com/ArroyoSystems/arroyo) | Stream processing with SQL for live operational data. | real time pipelines | 5k |
+| [RisingWave](https://github.com/risingwavelabs/risingwave) | Streaming database for always fresh dashboards. | live metrics | 9k |
+
+## APIs and web services
+
+| Tool | What it does | Best for | Stars |
+|------|--------------|----------|-------|
+| [Axum](https://github.com/tokio-rs/axum) | Build ergonomic HTTP APIs on Tokio and Tower. | internal APIs | 28k |
+| [Actix Web](https://github.com/actix/actix-web) | Very fast web framework for high traffic services. | customer facing APIs | 25k |
+| [Rocket](https://github.com/rwf2/Rocket) | Typed routes and guards for safer web services. | small services | 26k |
+| [Hyper](https://github.com/hyperium/hyper) | Low level HTTP building block used across the ecosystem. | custom gateways | 17k |
+| [reqwest](https://github.com/seanmonstar/reqwest) | HTTP client for integrations, webhooks, and sync jobs. | third party integrations | 12k |
+| [xh](https://github.com/ducaale/xh) | Send and inspect HTTP requests from the terminal. | API debugging | 8k |
+| [Pingora](https://github.com/cloudflare/pingora) | Proxy framework built for serious traffic. | edge and proxy work | 28k |
+| [rustls](https://github.com/rustls/rustls) | Modern TLS without OpenSSL pain. | secure services | 8k |
+| [Tokio](https://github.com/tokio-rs/tokio) | Async runtime behind most Rust network services. | concurrent workloads | 34k |
+
+## Databases, search, and queues
+
+| Tool | What it does | Best for | Stars |
+|------|--------------|----------|-------|
+| [Meilisearch](https://github.com/meilisearch/meilisearch) | Instant search for stores, docs, and help centers. | e-commerce search | 60k |
+| [Qdrant](https://github.com/qdrant/qdrant) | Vector search for recommendations and AI retrieval. | AI support search | 36k |
+| [SurrealDB](https://github.com/surrealdb/surrealdb) | Document and graph database with realtime queries. | app backends | 33k |
+| [InfluxDB](https://github.com/influxdata/influxdb) | Time series store for metrics and events. | metrics storage | 32k |
+| [TiKV](https://github.com/tikv/tikv) | Distributed transactional key value store. | scaled storage | 17k |
+| [Tantivy](https://github.com/tantivy-search/tantivy) | Embed full text search inside your own service. | custom search | 17k |
+| [Sonic](https://github.com/valeriansaliou/sonic) | Lightweight search backend for small products. | lean search | 21k |
+| [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) | Observability database for metrics, logs, and traces. | telemetry storage | 7k |
+| [Iggy](https://github.com/apache/iggy) | Persistent message streaming with low overhead. | event pipelines | 5k |
+| [Fluvio](https://github.com/infinyon/fluvio) | Streaming platform for realtime data applications. | event driven ops | 5k |
+| [redb](https://github.com/cberner/redb) | Embedded key value database, simple and safe. | local first tools | 5k |
+| [SQLx](https://github.com/launchbadge/sqlx) | Async SQL with compile time checked queries. | database services | 18k |
+| [Diesel](https://github.com/diesel-rs/diesel) | Safe ORM and query builder for relational data. | typed data access | 14k |
+
+## Monitoring and reliability
+
+| Tool | What it does | Best for | Stars |
+|------|--------------|----------|-------|
+| [tracing](https://github.com/tokio-rs/tracing) | Structured diagnostics for async Rust services. | service debugging | 7k |
+| [OpenTelemetry Rust](https://github.com/open-telemetry/opentelemetry-rust) | Export traces, metrics, and logs to your stack. | observability | 3k |
+| [Sentry Rust](https://github.com/getsentry/sentry-rust) | Crash and error reporting for Rust services. | error tracking | 1k |
+| [gping](https://github.com/orf/gping) | Ping with a live graph during network checks. | network triage | 13k |
+
+## Self-hosted business tools
+
+| Tool | What it does | Best for | Stars |
+|------|--------------|----------|-------|
+| [Vaultwarden](https://github.com/dani-garcia/vaultwarden) | Self-hosted password manager compatible with Bitwarden clients. | team credentials | 73k |
+| [RustDesk](https://github.com/rustdesk/rustdesk) | Remote desktop you can self-host for support teams. | remote support | 136k |
+| [Tauri](https://github.com/tauri-apps/tauri) | Build small desktop apps with web UI and Rust core. | internal desktop tools | 114k |
+| [Deno](https://github.com/denoland/deno) | Secure JavaScript runtime for automation scripts. | scripting and tooling | 109k |
+| [uv](https://github.com/astral-sh/uv) | Extremely fast Python package and project manager. | Python ops tooling | 93k |
+| [Ruff](https://github.com/astral-sh/ruff) | Python linter and formatter that runs in milliseconds. | code quality gates | 52k |
+
+## How to use this list
+
+Start with the CLI section. Those tools pay back in the first week. Then pick one data tool, one API framework, and one observability piece that match your stack. Do not adopt all of it at once.
+
+## Contributing
+
+Suggestions are welcome. Open an issue or pull request with:
+
+1. The tool name and GitHub link.
+2. One original sentence on the operational problem it solves.
+3. The category it belongs in and a best for tag.
+4. Evidence it is maintained, such as a recent release or commit.
+
+Tools that are abandoned, duplicated by a stronger entry, or only useful inside Rust development will not be added.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
