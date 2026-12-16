@@ -22,25 +22,27 @@ Developers keep rewriting infrastructure in Rust for a reason: fast startup, low
 
 ## CLI and terminal productivity
 
-| Tool | What it does | Best for | Stars |
-|------|--------------|----------|-------|
-| [ripgrep](https://github.com/BurntSushi/ripgrep) | Search huge codebases and log folders in seconds. | support investigations | 71k |
-| [fd](https://github.com/sharkdp/fd) | Find files by name without remembering find syntax. | ops file hunts | 45k |
-| [bat](https://github.com/sharkdp/bat) | Read configs and logs with syntax highlighting. | config review | 62k |
-| [eza](https://github.com/eza-community/eza) | List directories with git status and icons. | daily terminal work | 24k |
-| [zoxide](https://github.com/ajeetdsouza/zoxide) | Jump to frequent project folders by partial name. | multi project ops | 41k |
-| [starship](https://github.com/starship/starship) | One fast prompt across shells and servers. | team shell setup | 61k |
-| [hyperfine](https://github.com/sharkdp/hyperfine) | Benchmark commands before and after a fix. | performance proof | 29k |
-| [procs](https://github.com/dalance/procs) | See processes in a readable modern table. | server triage | 6k |
-| [bottom](https://github.com/ClementTsang/bottom) | Watch CPU, memory, disk, and network live. | incident response | 14k |
-| [zellij](https://github.com/zellij-org/zellij) | Keep panes and sessions for long running ops work. | remote sessions | 37k |
-| [nushell](https://github.com/nushell/nushell) | Treat command output as structured data. | data heavy shell work | 41k |
-| [just](https://github.com/casey/just) | Save repeatable runbook commands in one file. | runbooks | 37k |
-| [mise](https://github.com/jdx/mise) | Manage tool versions and tasks per project. | dev environments | 37k |
-| [dust](https://github.com/bootandy/dust) | Find what is eating disk space, visually. | disk incidents | 13k |
-| [broot](https://github.com/Canop/broot) | Navigate and act on deep folder trees fast. | file cleanup | 13k |
-| [gitui](https://github.com/gitui-org/gitui) | Stage, commit, and inspect git without leaving terminal. | release work | 23k |
-| [delta](https://github.com/dandavison/delta) | Read diffs clearly during reviews and hotfixes. | code review | 33k |
+These examples are for macOS with [Homebrew](https://brew.sh/) already installed. The tool links also lead to upstream instructions for other platforms.
+
+| Tool | What it does | Best for | Stars | Install with Homebrew |
+|------|--------------|----------|-------|-----------------------|
+| [ripgrep](https://github.com/BurntSushi/ripgrep) | Search huge codebases and log folders in seconds. | support investigations | 71k | [`brew install ripgrep`](https://formulae.brew.sh/formula/ripgrep) |
+| [fd](https://github.com/sharkdp/fd) | Find files by name without remembering find syntax. | ops file hunts | 45k | [`brew install fd`](https://formulae.brew.sh/formula/fd) |
+| [bat](https://github.com/sharkdp/bat) | Read configs and logs with syntax highlighting. | config review | 62k | [`brew install bat`](https://formulae.brew.sh/formula/bat) |
+| [eza](https://github.com/eza-community/eza) | List directories with git status and icons. | daily terminal work | 24k | [`brew install eza`](https://formulae.brew.sh/formula/eza) |
+| [zoxide](https://github.com/ajeetdsouza/zoxide) | Jump to frequent project folders by partial name. | multi project ops | 41k | [`brew install zoxide`](https://formulae.brew.sh/formula/zoxide) |
+| [starship](https://github.com/starship/starship) | One fast prompt across shells and servers. | team shell setup | 61k | [`brew install starship`](https://formulae.brew.sh/formula/starship) |
+| [hyperfine](https://github.com/sharkdp/hyperfine) | Benchmark commands before and after a fix. | performance proof | 29k | [`brew install hyperfine`](https://formulae.brew.sh/formula/hyperfine) |
+| [procs](https://github.com/dalance/procs) | See processes in a readable modern table. | server triage | 6k | [`brew install procs`](https://formulae.brew.sh/formula/procs) |
+| [bottom](https://github.com/ClementTsang/bottom) | Watch CPU, memory, disk, and network live. | incident response | 14k | [`brew install bottom`](https://formulae.brew.sh/formula/bottom) |
+| [zellij](https://github.com/zellij-org/zellij) | Keep panes and sessions for long running ops work. | remote sessions | 37k | [`brew install zellij`](https://formulae.brew.sh/formula/zellij) |
+| [nushell](https://github.com/nushell/nushell) | Treat command output as structured data. | data heavy shell work | 41k | [`brew install nushell`](https://formulae.brew.sh/formula/nushell) |
+| [just](https://github.com/casey/just) | Save repeatable runbook commands in one file. | runbooks | 37k | [`brew install just`](https://formulae.brew.sh/formula/just) |
+| [mise](https://github.com/jdx/mise) | Manage tool versions and tasks per project. | dev environments | 37k | [`brew install mise`](https://formulae.brew.sh/formula/mise) |
+| [dust](https://github.com/bootandy/dust) | Find what is eating disk space, visually. | disk incidents | 13k | [`brew install dust`](https://formulae.brew.sh/formula/dust) |
+| [broot](https://github.com/Canop/broot) | Navigate and act on deep folder trees fast. | file cleanup | 13k | [`brew install broot`](https://formulae.brew.sh/formula/broot) |
+| [gitui](https://github.com/gitui-org/gitui) | Stage, commit, and inspect git without leaving terminal. | release work | 23k | [`brew install gitui`](https://formulae.brew.sh/formula/gitui) |
+| [delta](https://github.com/dandavison/delta) | Read diffs clearly during reviews and hotfixes. | code review | 33k | [`brew install git-delta`](https://formulae.brew.sh/formula/git-delta) |
 
 ## Log, CSV, and data processing
 
