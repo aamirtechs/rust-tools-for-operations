@@ -44,6 +44,19 @@ These examples are for macOS with [Homebrew](https://brew.sh/) already installed
 | [gitui](https://github.com/gitui-org/gitui) | Stage, commit, and inspect git without leaving terminal. | release work | 23k | [`brew install gitui`](https://formulae.brew.sh/formula/gitui) |
 | [delta](https://github.com/dandavison/delta) | Read diffs clearly during reviews and hotfixes. | code review | 33k | [`brew install git-delta`](https://formulae.brew.sh/formula/git-delta) |
 
+**Native Windows builds.** Upstream releases publish Windows binaries or installers for
+[ripgrep](https://github.com/BurntSushi/ripgrep/releases/tag/16.0.0), [fd](https://github.com/sharkdp/fd/releases/tag/v10.5.2),
+[bat](https://github.com/sharkdp/bat/releases/tag/v0.27.0), [eza](https://github.com/eza-community/eza/releases/tag/v0.23.5),
+[zoxide](https://github.com/ajeetdsouza/zoxide/releases/tag/v0.11.0), [starship](https://github.com/starship/starship/releases/tag/v1.28.0),
+[hyperfine](https://github.com/sharkdp/hyperfine/releases/tag/v2.0.0), [procs](https://github.com/dalance/procs/releases/tag/v0.14.12),
+[bottom](https://github.com/ClementTsang/bottom/releases/tag/0.15.0), [zellij](https://github.com/zellij-org/zellij/releases/tag/v0.46.1),
+[nushell](https://github.com/nushell/nushell/releases/tag/0.117.0), [just](https://github.com/casey/just/releases/tag/1.59.0),
+[mise](https://github.com/jdx/mise/releases/tag/v2026.12.10), [dust](https://github.com/bootandy/dust/releases/tag/v1.2.8),
+[gitui](https://github.com/gitui-org/gitui/releases/tag/v0.28.1), and [delta](https://github.com/dandavison/delta/releases/tag/0.23.0).
+[Broot](https://github.com/Canop/broot/releases/tag/v1.63.0) uses a shared ZIP;
+its [release targets](https://github.com/Canop/broot/blob/v1.63.0/build-scripts/_targets.sh) include x86-64 Windows.
+Check the release assets for your architecture.
+
 ## Log, CSV, and data processing
 
 | Tool | What it does | Best for | Stars |
